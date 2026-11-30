@@ -453,4 +453,4 @@ available — see [COMMERCIAL.md](COMMERCIAL.md). The library ships with zero th
 the whole artifact can be licensed directly.
 
 Contributions are welcome under the CLA and dependency-license policy in
-[CONTRIBUTING.md](CONTRIBUTING.md) (enforced in CI)
+[CONTRIBUTING.md](CONTRIBUTING.md) (enforced in CI).
